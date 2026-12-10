@@ -2,7 +2,7 @@
 name = "pyCTF"
 version = "0.1.0-beta"
 authors = [
-  { name="Benjamin L Weare", email="benjamin.weare1@nottingham.ac.uk" }]
+  { name="Emma Weare", email="emma.weare@nottingham.ac.uk" }]
 description = "Python for CTF measurement"
 readme = "README.md"
 requires-python = ">=3.9"
